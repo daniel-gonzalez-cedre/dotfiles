@@ -38,6 +38,7 @@
 // #let surjective(x) = $#x$ + " is surjective"
 // #let bijective(x) = $#x$ + " is bijective"
 
+#let count = math.class("unary", $hash$)
 // #let hash()
 // #let hash(x) = math.class("normal", $hash$)
 // #let card = math.class("normal", text(size: 0.8em)[#math.hash])
@@ -83,6 +84,23 @@
   return math.class("normal", glyph)
 }
 
+#let ROOT        = math.class("normal", formatting.mono("ROOT"))
+#let ANCESTORS   = math.class("normal", formatting.mono("ANC"))
+#let DESCENDANTS = math.class("normal", formatting.mono("DES"))
+#let PARENT      = math.class("normal", formatting.mono("PAR"))
+#let CHILDREN    = math.class("normal", formatting.mono("CHL"))
+#let DEPTH       = math.class("normal", formatting.mono("DPT"))
+#let HEIGHT      = math.class("normal", formatting.mono("HGT"))
+#let LEAVES      = math.class("normal", formatting.mono("LVS"))
+#let LTEQ(T)    = math.class("relation", $#block[$lt.eq$]_#T$)
+#let LTEQNOT(T) = math.class("relation", $#block[$lt.eq.not$]_#T$)
+#let LT(T)      = math.class("relation", $#block[$lt$]_#T$)
+#let LTNOT(T)   = math.class("relation", $#block[$lt.not$]_#T$)
+#let GTEQ(T)    = math.class("relation", $#block[$gt.eq$]_#T$)
+#let GTEQNOT(T) = math.class("relation", $#block[$gt.eq.not$]_#T$)
+#let GT(T)      = math.class("relation", $#block[$gt$]_#T$)
+#let GTNOT(T)   = math.class("relation", $#block[$gt.not$]_#T$)
+
 // #let domain(f)   = $op(frak("dom"))(#f)$
 // #let codomain(f) = $op(frak("cod"))(#f)$
 
@@ -102,11 +120,15 @@
 
 #let id = math.class("normal", formatting.mono("id"))
 
-#let min = formatting.mono("min")
-#let max = formatting.mono("max")
+#let min = math.class("normal", formatting.math-text("min"))
+#let max = math.class("normal", formatting.math-text("max"))
+#let inf = math.class("normal", formatting.math-text("inf"))
+#let sup = math.class("normal", formatting.math-text("sup"))
 
-#let inf = formatting.mono("inf")
-#let sup = formatting.mono("sup")
+// #let min = formatting.mono("min")
+// #let max = formatting.mono("max")
+// #let inf = formatting.mono("inf")
+// #let sup = formatting.mono("sup")
 
 #let unions = math.class("unary", math.union)
 #let inters = math.class("unary", math.inter)

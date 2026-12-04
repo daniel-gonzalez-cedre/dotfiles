@@ -15,7 +15,14 @@
 }
 
 #let mono(..args) = {
-  set text(font: "TX-02", size: 0.9em, ..args.named())
+  set text(font: "TX-02", size: 0.95em, ..args.named())
+  utilities.to-string(..args.pos())
+}
+
+// #let pixel = math.frak
+
+#let pixel(..args) = {
+  set text(font: "Dosage Mono", size: 0.85em, ..args.named())
   utilities.to-string(..args.pos())
 }
 
